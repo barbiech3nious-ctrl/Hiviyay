@@ -1,53 +1,332 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-TW">
 <head>
-    <tittle></tittle>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="stylesheet" href="css/style.css" type="text/css" />
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brunch Bistro — 每日新鮮好食，自 1967 年，為清晨而生的餐廳。">
+  <title>Brunch Bistro｜首頁</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
 </head>
 <body>
-<header id="masterhead">
-    <h1><img alt="Red Lentern logo" src="images/rl_logo.png" ></h1>
-    <ul id="nav">
-        <li><a class="active" tittle="Red Leantern home" href="index.html">Home</a></li>
-        <li><a title="Design services" href="service.html">Services</a></li>
-        <li><a tittle="Our work" href="portofolio.html">Portofolio</a></li>
-        <li><a tittle="Contact" href="contact.html">Contact</a></li>
-    </ul>
-</header>
-<article id="mainContent">
-    <section id="tittleBar">
-        <img alt="tokyo buildings" src="img/tokyo.jpg"/>
-        <h1>Red Lentern builds unique interfaces <span class="amp">&amp;</span> user esxperiences for web and mobile applications.
-        </h1>
-    </section>
-    <section id="content">
-        <h2>Welcome</h2>
-        <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Minus molestiae ullam soluta incidunt voluptatem dolor animi tempora, quidem dolorum numquam, consectetur assumenda! Dolorem id, repellendus rerum accusantium fugit fuga sunt eos dolores fugiat eaque, earum maxime sequi animi adipisci unde eligendi laudantium velit ipsum? Possimus facilis eaque quas alias debitis! </p>
-        <p> if you or your company is interested in working with us, please check our portofolio of our work and contact us with your project details.............</p>
-    <ul id="link-list">
-        <li><a tittle="view our portofolio">View full portofolio</a></li>
-        <li><a tittle="contact us">Contact us</a></li>
-    </ul>
-    </section>
-    <section id="sidebar">
-        <h2> Our Work</h2>
-        <ul id="port">
-            <li><img alt="comp0" src="images/markinjapan.jpg" /></li>
-            <li><img alt="comp1" src="images/a2g.jpg" /></li>
-            <li><img alt="comp2" src="images/foobar.jpg" /></li>
-            <li><img alt="comp3" src="images/rpm.jpg" /></li>
-        </ul>
-    </section>
 
-</article>
-<footer id="footer">
-<p>Cpyright &copy; 2024 Red Lentern. All rights reserved.</p>
+  <!-- 01｜導覽列 -->
+  <header class="navbar-bar" id="navbar">
+    <div class="container-fluid navbar-inner">
+      <a href="#" class="navbar-logo" aria-label="Brunch Bistro"><img src="assets/logo.png" alt="Brunch Bistro 標誌"></a>
+      <nav class="navbar-menu" aria-label="主要導覽">
+        <a href="#home" class="menu-link is-active">首頁</a>
+        <a href="#about" class="menu-link">關於我們</a>
+        <a href="#menu" class="menu-link">菜單</a>
+        <a href="#news" class="menu-link">食聞</a>
+        <a href="#reservation" class="menu-link">預約訂位</a>
+        <a href="#contact" class="menu-link">聯絡我們</a>
+      </nav>
+      <a href="#reservation" class="btn btn-cta">預約訂位</a>
+      <button class="navbar-toggle" id="navbarToggle" aria-label="開啟導覽選單" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-</footer>
+  <!-- 02｜首屏 Hero -->
+  <section class="hero" id="home">
+    <img class="hero-bg" src="assets/hero-bg.png" alt="" aria-hidden="true">
+    <div class="container-fluid hero-inner">
+      <div class="hero-text">
+        <p class="hero-tag"><span></span>自 1967 年・每日新鮮好食</p>
+        <h1 class="hero-title">發現味覺的<br>全新層次</h1>
+        <p class="hero-lede">來這裡，吃好也吃得健康。我們以每日新鮮食材，為您準備營養均衡的早午餐，從清晨的第一杯咖啡到午後的甜點。</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary-btn">查看菜單</a>
+          <a href="#about" class="btn btn-outline-btn">認識我們的餐廳</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <img src="assets/portrait.png" alt="一道早午餐" class="hero-portrait">
+        <img src="assets/circle.png" alt="酪梨吐司" class="hero-circle">
+        <span class="hero-ring" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
 
+  <!-- 03｜關於餐廳 -->
+  <section class="about-section" id="about">
+    <div class="container-fluid about-inner">
+      <div class="about-text">
+        <p class="about-tag"><span></span>關於我們・自 1967 年</p>
+        <h2 class="about-title">一間為清晨而生的餐廳</h2>
+        <p class="about-lede">自 1967 年以來，Brunch Bistro 以每日新鮮食材與傳統手藝，為每一位來賓準備營養均衡的早午餐。從清晨的第一杯咖啡，到午後的甜點，我們相信幸福是自家製的。</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">57</span><span class="stat-label">年・家族經營</span></div>
+          <div class="stat"><span class="stat-num">每日</span><span class="stat-label">清晨直送食材</span></div>
+          <div class="stat"><span class="stat-num">120</span><span class="stat-label">道・早午餐菜色</span></div>
+        </div>
+        <a href="#menu" class="btn btn-outline-gold">認識我們的餐廳</a>
+      </div>
+      <div class="about-visual reveal">
+        <div class="about-frame">
+          <img src="assets/about-1.png" alt="廚房與餐桌" class="about-img about-img-1">
+          <span class="about-gold-frame" aria-hidden="true"></span>
+          <img src="assets/about-2.png" alt="早午餐上桌" class="about-img about-img-2">
+          <span class="about-gold-line about-gold-line-1" aria-hidden="true"></span>
+          <span class="about-gold-line about-gold-line-2" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04｜我們做什麼 -->
+  <section class="what-section" id="what">
+    <div class="container-fluid what-inner">
+      <div class="what-head">
+        <p class="section-label coral">我們做什麼</p>
+        <h2 class="section-title">每日現做的早午餐</h2>
+        <p class="section-lede coral">每一道菜色都由主廚親自備製，使用當日清晨送達的食材，簡單、營養、有溫度。</p>
+      </div>
+      <div class="cards-row">
+        <article class="dish-card reveal">
+          <img src="assets/portrait.png" alt="酪梨吐司" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">酪梨吐司＋水波蛋</h3>
+            <p class="card-desc">新鮮酪梨泥抹上烤得酥脆的酸種麵包，鋪上水波蛋與微型蔬菜，淋上初榨橄欖油。</p>
+            <div class="card-price"><span class="price">$15.00</span><a href="#menu" class="card-link">查看菜色 →</a></div>
+          </div>
+        </article>
+        <article class="dish-card reveal">
+          <img src="assets/card-1.png" alt="煎蛋麵包" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">雙蛋煎蛋配麵包</h3>
+            <p class="card-desc">兩顆煎蛋配上烤酸種麵包，佐櫻桃番茄與藍紋起司，點綴黑胡椒與海鹽。</p>
+            <div class="card-price"><span class="price">$10.00</span><a href="#menu" class="card-link">查看菜色 →</a></div>
+          </div>
+        </article>
+        <article class="dish-card reveal">
+          <img src="assets/card-2.png" alt="菠菜沙拉" class="card-img">
+          <div class="card-body">
+            <h3 class="card-title">菠菜鷹豆沙拉</h3>
+            <p class="card-desc">嫩菠菜、鷹豆、酪梨與水煮蛋，淋上檸檬油醋，清爽而飽足。</p>
+            <div class="card-price"><span class="price">$11.50</span><a href="#menu" class="card-link">查看菜色 →</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05｜全幅圖像帶 -->
+  <section class="band" aria-label="美味且營養">
+    <img class="band-bg" src="assets/band.png" alt="" aria-hidden="true">
+    <div class="band-overlay">
+      <div class="container-fluid band-inner">
+        <p class="band-label">DELICIOUS &amp; NUTRITIOUS</p>
+        <h2 class="band-title">美味且營養，是我們的堅持</h2>
+        <p class="band-lede">我們選用當日清晨送達的蔬菜、雞蛋與酪梨，以最簡單的方式呈現食材本味。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06｜精選菜單 -->
+  <section class="menu-section" id="menu">
+    <div class="container-fluid menu-inner">
+      <div class="what-head">
+        <p class="section-label coral">精選菜單</p>
+        <h2 class="section-title">最受歡迎的四道菜色</h2>
+        <p class="section-lede coral">從清晨的第一顆雞蛋到現烤的麵包，每一道都是菜單上長期受客人青睞的經典。</p>
+      </div>
+      <div class="menu-panel">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <img src="assets/portrait.png" alt="經典歐姆蛋">
+            <div class="menu-text">
+              <h3 class="menu-title">經典歐姆蛋</h3>
+              <p class="menu-desc">現打雞蛋拌入起司與細香蔥，煎至微潤，佐薯塊與生菜。</p>
+              <span class="menu-price">$15.00</span>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="assets/card-1.png" alt="蔓越莓鬆餅">
+            <div class="menu-text">
+              <h3 class="menu-title">蔓越莓鬆餅</h3>
+              <p class="menu-desc">手工現煎，佐蔓越莓醬與楓糖，配現打鮮奶油。</p>
+              <span class="menu-price">$10.00</span>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="assets/card-2.png" alt="經典青醬義麵">
+            <div class="menu-text">
+              <h3 class="menu-title">經典青醬義麵</h3>
+              <p class="menu-desc">現打羅勒青醬拌入義麵，佐松子與帕瑪森起司。</p>
+              <span class="menu-price">$11.50</span>
+            </div>
+          </div>
+          <div class="menu-item">
+            <img src="assets/band.png" alt="草莓藍莓華夫餅">
+            <div class="menu-text">
+              <h3 class="menu-title">草莓藍莓華夫餅</h3>
+              <p class="menu-desc">現點現做，佐新鮮草莓、藍莓與楓糖，配現打鮮奶油。</p>
+              <span class="menu-price">$12.13</span>
+            </div>
+          </div>
+        </div>
+        <div class="menu-footer">
+          <p class="menu-note">所有菜色皆提供素食選項，歡迎告知我們的服務人員。</p>
+          <a href="#reservation" class="btn btn-primary-btn">立即訂位</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07｜主廚團隊 -->
+  <section class="chef-section">
+    <div class="container-fluid chef-inner">
+      <div class="what-head cream">
+        <p class="section-label gold">主廚團隊</p>
+        <h2 class="section-title">認識我們的主廚</h2>
+        <p class="section-lede muted">他們每天清晨進廚房，從選食材到擺盤，親手完成每一盤端上桌的料理。</p>
+      </div>
+      <div class="chef-row">
+        <article class="chef-card reveal">
+          <img src="assets/chef-1.png" alt="丹．拉森">
+          <h3 class="chef-name">丹．拉森</h3>
+          <p class="chef-title">行政主廚・早午餐</p>
+        </article>
+        <article class="chef-card reveal">
+          <img src="assets/chef-2.png" alt="妲娜．宋拉">
+          <h3 class="chef-name">妲娜．宋拉</h3>
+          <p class="chef-title">甜點主廚・烘焙</p>
+        </article>
+        <article class="chef-card reveal">
+          <img src="assets/chef-3.png" alt="迪恩．拉爾斯">
+          <h3 class="chef-name">迪恩．拉爾斯</h3>
+          <p class="chef-title">食材採購・農場直送</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08｜預約訂位 -->
+  <section class="reserve-section" id="reservation">
+    <div class="container-fluid reserve-inner">
+      <div class="reserve-head">
+        <p class="section-label gold">預約訂位</p>
+        <h2 class="section-title light">預約您的餐桌</h2>
+        <p class="reserve-lede">選擇人數、日期與時間，我們為您保留一個清晨的位置。</p>
+      </div>
+      <form class="reserve-form" id="reserveForm" novalidate>
+        <label class="field">
+          <span class="field-label">人數</span>
+          <input type="text" id="reserveParty" value="2 位" inputmode="numeric" aria-label="人數">
+        </label>
+        <label class="field">
+          <span class="field-label">日期</span>
+          <input type="text" id="reserveDate" value="2026年11月27日">
+        </label>
+        <label class="field">
+          <span class="field-label">時間</span>
+          <input type="text" id="reserveTime" value="上午 10:00">
+        </label>
+        <button type="submit" class="btn btn-pink">確認訂位</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 09｜味覺新層次 -->
+  <section class="taste-section" id="taste">
+    <div class="container-fluid taste-inner">
+      <div class="taste-text">
+        <p class="taste-tag"><span></span>味覺新層次</p>
+        <h2 class="taste-title">味覺的<br>全新層次</h2>
+        <p class="taste-lede">從清晨的第一顆雞蛋，到午後最後一盤華夫餅，我們希望每一餐都讓你感受到生活本身的滋味。</p>
+        <a href="#menu" class="btn btn-primary-btn">查看菜單</a>
+      </div>
+      <div class="taste-visual reveal">
+        <div class="taste-frame">
+          <img src="assets/band.png" alt="華夫餅" class="taste-img">
+          <span class="taste-gold-frame" aria-hidden="true"></span>
+          <img src="assets/circle.png" alt="" class="taste-circle">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10｜最新食聞 -->
+  <section class="news-section" id="news">
+    <div class="container-fluid news-inner">
+      <div class="news-head">
+        <p class="section-label gold">最新食聞</p>
+        <h2 class="section-title light">廚房裡最新的故事</h2>
+        <p class="news-lede">季節食材、食譜與主廚的觀察，每個星期更新一次。</p>
+      </div>
+      <div class="news-row">
+        <article class="news-card reveal">
+          <img src="assets/news-1.png" alt="水波蛋的三個關鍵">
+          <div class="news-body">
+            <p class="news-meta"><span class="news-date">2026年11月27日</span><span class="news-tag">・食譜・2 則留言</span></p>
+            <h3 class="news-title">水波蛋的三個關鍵</h3>
+            <p class="news-desc">火候、時間與鹽，決定一顆蛋的形狀與口感。</p>
+            <a href="#" class="news-link">閱讀更多 →</a>
+          </div>
+        </article>
+        <article class="news-card reveal">
+          <img src="assets/news-2.png" alt="清晨五點的農場直送">
+          <div class="news-body">
+            <p class="news-meta"><span class="news-date">2026年11月20日</span><span class="news-tag">・食材・3 則留言</span></p>
+            <h3 class="news-title">清晨五點的農場直送</h3>
+            <p class="news-desc">每週二與五，蔬菜與雞蛋在日出前抵達廚房。</p>
+            <a href="#" class="news-link">閱讀更多 →</a>
+          </div>
+        </article>
+        <article class="news-card reveal">
+          <img src="assets/news-3.png" alt="冬季新菜色預告">
+          <div class="news-body">
+            <p class="news-meta"><span class="news-date">2026年11月12日</span><span class="news-tag">・菜單・1 則留言</span></p>
+            <h3 class="news-title">冬季新菜色預告</h3>
+            <p class="news-desc">三道新菜色將於十二月初登場，先讓主廚告訴你。</p>
+            <a href="#" class="news-link">閱讀更多 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11｜頁尾 -->
+  <footer class="footer-section" id="contact">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-logo-tile"><img src="assets/logo.png" alt="Brunch Bistro 標誌"></div>
+        <p class="footer-tagline">幸福，是自家做的</p>
+        <div class="footer-actions">
+          <a href="#menu" class="btn btn-outline-gold">探索菜單</a>
+          <a href="#reservation" class="btn btn-pink">立即訂位</a>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-data">
+        <div class="footer-col">
+          <h3 class="footer-col-title">聯絡我們</h3>
+          <p>123 任意市，任意街<br>ST 12345</p>
+          <p class="footer-phone">+123-456-7890</p>
+          <p class="footer-email">hello@brunchplace.com</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col-title">營業時間</h3>
+          <p>週二至週日<br>上午 9:00 – 下午 3:00</p>
+          <p class="footer-closed">週一為休店日</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-col-title">關注我們</h3>
+          <p>Instagram・Facebook・LINE</p>
+          <p class="footer-web">www.brunchplace.com</p>
+        </div>
+      </div>
+      <p class="footer-copyright">© 2026 Brunch Bistro・版權所有</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
